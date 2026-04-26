@@ -1,0 +1,14 @@
+# Local data — never commit
+data/
+node_modules/
+config.json
+config.local.json
+*.log
+*.sqlite
+*.sqlite-*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
